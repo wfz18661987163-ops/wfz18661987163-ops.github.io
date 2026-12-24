@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 016 期 · 把一件事拆成看得懂的步骤</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 016 期 · 2026.12.25<br>事务所观察 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 人物与事务所</p>
+<h1>把一件事<em>拆成看得懂的步骤</em>，<br>再让它自己长成东西</h1>
+
+<div class="cover">
+  <div>
+    <p class="lead"><b><span class="q" tabindex="0" data-t="≈ 相当于国内那种什么都能做的跨界设计事务所，从一把椅子到一座展馆都接">nendo</span></b>（读音近「黏土」，取日语里可塑黏土之意）2002 年由 <span class="q" tabindex="0" data-t="≈ 相当于国内一位 40 多岁的明星设计师，既是事务所老板也是主创">Oki Sato（佐藤大）</span> 在东京创立，同年他从早稻田大学拿到建筑学硕士；2005 年再设米兰办公室。二十多年里，他的作品从一张能剥开的纸椅，跨到大阪世博的日本馆，再到法国新一代高铁的车厢。</p>
+    <p class="lead">他自称不擅长画效果图，只会画漫画式的涂鸦。可正是这种「涂鸦」——把一件事拆成三五个看得见的动作——成了这家事务所真正的产品。</p>
+    <div class="nums">
+      <div><b>2002</b><span>创立于东京，同年米兰设点</span></div>
+      <div><b>400</b><span>一年同时推进的项目量级</span></div>
+      <div><b>1,600</b><span>日本馆 CLT 用量，立方米</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GCH9bMzdfoF02rx1g2UcaVoYnZM" alt="佐藤大肖像">
+    <figcaption>Oki Sato（佐藤大），nendo 创始人。摄影：Kento Mori</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 他怎么工作</i>先画一张图，再让图长成东西</h2>
+<p class="sub">不是先想造型，而是先想「哪一步被人看见」。</p>
+
+<div class="box">
+  <p>nendo 的项目几乎都从黑白分解图开始：一个动作、一个断面、一次「剥开」或「翻开」。他最出名的做法是先把使用过程画成连环画，确认每一步都能被一眼读懂，再回头找材料与工艺。他自己给的标准很朴素——<b>设计要能讲一个有趣的故事，讲不清就不是好设计。</b></p>
+  <p>第二个关键词是「间」。他不设计物体本身，而是设计物体之间、动作之间那道缝：两个单元之间留出的一线缝隙，正好走电线；一卷纸层层剥开，缝隙本身变成座面。这个思路让同一套图纸可以同时成立在几十元的日用品和上亿元的公共建筑上。</p>
+  <p>第三点是工业化承诺。图纸一旦成立，就要求它能被量产、被拆散、被运输、被再装回去。这不是风格选择，而是他对「设计能不能落地」的自我约束。</p>
+</div>
+
+<h2><i>02 · 三件东西</i>纸、木、钢：三个尺度，一套方法</h2>
+<p class="sub">从一只手能拎走的家具，到一列跑 300 公里的车。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UdPlbOK85oTidzxuTQrcOkdonVe" alt="Cabbage Chair，2008">
+    <figcaption>Cabbage Chair（卷心菜椅），2008，为 <span class="q" tabindex="0" data-t="≈ 日本时装设计师，以「褶皱」面料与一块布成衣的理念闻名">Issey Miyake（三宅一生）</span> 策展的「XXIst Century Man」展而作。图／nendo</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品一 · 家具 · 2008</p>
+    <h3>一卷废纸，剥开就是一把椅子</h3>
+    <p>三宅一生请他用服装压褶工序里大量产生、通常被丢弃的褶皱纸做家具。他的答案是：把纸卷成圆柱，从中心往下切开一半，再一层层向外剥——剥到某个程度，座面自然出现。生产时加入的树脂让纸「记住」形状，褶皱本身提供弹性，坐上去意外柔软。</p>
+    <p>它至今没有量产，因为运输逻辑被他改写了：整把椅子可以卷成一筒发货，用户自己剥。这把椅子后来进了 MoMA、V&amp;A 与 Cooper Hewitt 的收藏。</p>
+    <div class="take"><b>可迁移：</b>把「最后的组装动作」交给使用者，产品就同时省掉了仓储、包装和一段说服。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L9jmbeENFoGJaoxsjCwcnylcnMf" alt="2025 大阪关西世博会日本馆">
+    <figcaption>2025 大阪·关西世博会日本馆，佐藤大任总制作人，建筑由 <span class="q" tabindex="0" data-t="≈ 日本最大的综合建筑设计事务所之一，相当于国内的部级大院">Nikken Sekkei（日建设计）</span> 设计。图／经济产业省</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品二 · 建筑 · 2025</p>
+    <h3>一圈木墙，拆完还能变成别处的房子</h3>
+    <p>日本馆的主题是「生命与生命之间」。他给出的形式极简：无数块竖立的 <span class="q" tabindex="0" data-t="≈ 正交胶合木，把木板纵横交错胶成厚板，可直接当墙体承重">CLT（正交胶合木）</span> 板沿圆周雁行排开，构成一圈圈环形廊道，最高 12 米，板与板之间留缝。</p>
+    <p>关键不在造型而在拆装：钢结构做骨架，CLT 板用结构螺钉与单边螺栓固定，世博结束后整馆可拆解，构件运往日本各地复用为建筑。全馆用掉约 1600 立方米 CLT——这个数字就是设计约束本身。</p>
+    <div class="take"><b>可迁移：</b>把「结束之后怎么办」写进设计任务书，临时建筑也能成为材料银行，而不是一堆待处理的废料。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FUM7bNEaTo92LHxDXKycuTyZnAf" alt="法国新一代 TGV 二等车厢内饰">
+    <figcaption>法国新一代 TGV（TGV M）二等车厢，nendo 负责内饰与外观涂装，与 <span class="q" tabindex="0" data-t="≈ 法国国铁旗下的规划设计机构，负责车站与交通空间设计">AREP</span> 合作。摄影：Yann Audic</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品三 · 交通工具 · 2026</p>
+    <h3>车厢里放了一条河</h3>
+    <p>法国国铁 <span class="q" tabindex="0" data-t="≈ 法国国家铁路公司，相当于国内的中国铁路">SNCF</span> 的第五代 TGV 于 2026 年底投入常规运营。他与 AREP 合作做内饰与外观涂装，灵感来自河床上的卵石：座椅、桌板、行李架的转角全部倒成大圆角，二等车厢整体做成蓝色。</p>
+    <p>这是典型的工程约束下的设计——模块要能快速拆换清洁，圆角要同时满足碰撞安全与视觉柔和。设计在这里不是加装饰，是把一堆硬指标翻译成一种触感。</p>
+    <div class="take"><b>可迁移：</b>面对全是规范与工期的项目，先找一条自然界的形态做统一语言，比逐条妥协更容易保住整体感。</div>
+  </div>
+</div>
+
+<h2><i>03 · 2026 这一年</i>他把社长交了出去</h2>
+<p class="sub">一个人一年能做四百个项目，靠的不是体力，是把自己从管理里摘出来。</p>
+
+<div class="box">
+  <p>2026 年 6 月 5 日，佐藤大宣布卸任公司社长（CEO），不离开事务所，而是把经营与组织交给团队，自己回到创作。这与他一贯的说法一致：事务所的价值不在规模，在于能持续产出「让人觉得有点意外、但不至于过分」的东西。</p>
+  <p>同期的动作也很密集：以色列 <span class="q" tabindex="0" data-t="≈ 以色列霍隆市的设计博物馆，以当代设计专题展著称">Design Museum Holon（霍隆设计博物馆）</span> 办了他的首个大型回顾展，70 余件作品按六类「之间」的空间关系铺开；为意大利木皮厂 <span class="q" tabindex="0" data-t="≈ 意大利木皮制造商，相当于国内的高端饰面厂">ALPI</span> 做的 Kasumi、Futae 两个木皮系列，在米兰展厅以《Layered Nature》展出到 2026 年 3 月底；年底又交出日本手球国家队的新球衣，七道流星轨迹对应场上七名队员。</p>
+</div>
+
+<h2><i>04 · 对从业者</i>一套能抄走的方法</h2>
+<p class="sub">不是学他的清淡，是学他怎么把问题变小。</p>
+
+<div class="box">
+  <p><b>主公式：把复杂需求切成一个能被看懂的「动作」，再让材料去完成剩下的部分。</b></p>
+  <ul>
+    <li><b>先画过程，不画成品。</b>把使用动作用三格漫画画出来，画不顺就说明设计有问题，这一步比效果图便宜得多。</li>
+    <li><b>到缝里找机会。</b>两个部件之间、两次使用之间、两个房间之间的那道空隙，往往是最省钱的创新点。</li>
+    <li><b>把尺寸与拆装写进方案。</b>能不能卷起来运、能不能拆下来再用，是方案阶段的判断，不是施工阶段的补救。</li>
+  </ul>
+</div>
+
+<h2><i>05 · 速览</i>其他动静</h2>
+<dl class="briefs">
+  <div><dt>2025.11</dt><dd>《Layered Nature》在米兰 ALPI 展厅开幕，展至 2026 年 3 月 31 日；同场发布 Kasumi（雾）与 Futae（双层）两款木皮。</dd></div>
+  <div><dt>2026.12</dt><dd>Design Museum Holon 回顾展持续展出；新加坡一处日企迎宾馆由 nendo 做设计监修、日本船场负责实施设计与施工，2026 年启用。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://www.nendo.jp/" target="_blank" rel="noopener">nendo 官网 nendo.jp（作品按年份与类别归档，可看完整图解）</a></p>
+  <p><a href="https://www.bilibili.com/video/av47907470/" target="_blank" rel="noopener">B 站 ·《一年设计 400 多个产品的日本鬼才设计师——佐藤大》，学生作品解读，播放约 3 万</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1esZoYKEXH/" target="_blank" rel="noopener">B 站 ·《原来法国新款高铁 TGV M 的设计师是一个日本人》，内饰实拍，播放约 800</a></p>
+  <p><a href="https://www.dezeen.com/2025/05/02/nikken-sekkei-japan-pavilion-expo-osaka-2025/" target="_blank" rel="noopener">Dezeen · 日本馆如何用 CLT 与沼气做一座可拆的展馆</a></p>
+  <p><a href="https://www.douyin.com/search/nendo%20%E4%BD%90%E8%97%A4%E5%A4%A7" target="_blank" rel="noopener">抖音 · 检索「nendo 佐藤大」看作品实测与展陈记录</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 016 期 · 2026.12.25 · 事务所观察</p>
+  <p>资料来源：nendo.jp · dezeen.com · german-design-council.de · design-milk.com · archiproducts.com · artdaily.cc · friedmanbenda.com · tecture.jp · gooood.cn</p>
+</div>
+
+</article>
+</body>
+</html>
