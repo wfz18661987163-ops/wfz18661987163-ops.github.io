@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 017 期 · 先排动线，再谈风格</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 017 期 · 2026.12.26<br>事务所观察 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 人物与事务所</p>
+<h1>先排<em>动线</em>，<br>再谈风格</h1>
+
+<div class="cover">
+  <div>
+    <p class="lead">琚宾 2003 年在深圳创办 <span class="q" tabindex="0" data-t="≈ 国内一线室内设计事务所，主业是高端酒店、会所、文化馆">水平线设计（Horizontal Design）</span>，二十多年只做一件事：把中国人自己的空间经验，翻译成当代的建筑语言。他不喜欢「中式元素」，也不做符号——他要的是气韵，是尺度带来的那点情绪。</p>
+    <p class="lead">他管自己叫「导演」。材料是演员，尺度是台词，人走进去，才开始演戏。</p>
+    <div class="nums">
+      <div><b>2003</b><span>创立于深圳</span></div>
+      <div><b>4,000</b><span>良壤中央水庭院，平方米</span></div>
+      <div><b>6</b><span>纽约工作室从设计到入住，年</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DxIDbCYDRoeoLpxj0k4cXPhEnoe" alt="琚宾肖像">
+    <figcaption>琚宾，水平线设计创始人兼首席创意总监。图／水平线设计</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 他怎么工作</i>先把一条路排成戏，再决定墙刷什么色</h2>
+<p class="sub">游园、倒影、朦胧——三个词，一套做法。</p>
+
+<div class="box">
+  <p>他做方案不先画立面，先排动线：人从哪进、第几米处转弯、抬头第一眼看到什么、走累了在哪坐下。这些点定下来，材料自己就有了答案。他的原话是，设计师作为导演，媒介就是材料，靠尺度的拿捏去牵引情绪。</p>
+  <p>所以他项目的骨架几乎一致：一条让人慢下来的窄道，一个突然放开的水院或大厅，几处刻意让人「迷路」的转折。良壤的导视是他故意做小做隐蔽的——他要客人走错，走错才看得见东西。</p>
+  <p>第二个支点是艺术。他说空间可以什么都没有，但不能没有艺术，于是艺术顾问从头参与到尾，而不是装修完了挂画。</p>
+</div>
+
+<h2><i>02 · 三件东西</i>一座旧糖厂、一池水、一间厂房</h2>
+<p class="sub">三个尺度，一种做法：让旧的留下，让新的退后。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YPDvbL3XUoFgZIxtZ0QcvTPUncc" alt="阳朔糖舍酒店水景与老厂房">
+    <figcaption>阳朔糖舍，原 1969 年国营阳朔糖厂。建筑：<span class="q" tabindex="0" data-t="≈ 国内做清水混凝土与海边图书馆的独立建筑师，直向建筑创始人">董功／直向建筑</span>；室内：琚宾／水平线设计。图／水平线设计</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品一 · 酒店旧改 · 2017 开业</p>
+    <h3>在锈与砖之间，塞进四个纯色</h3>
+    <p>老糖厂的墙体不能大动，他就把力气全用在颜色上：红的大堂、金的书吧、蓝的酒吧、钢板锈色的餐厅。每个空间一个高饱和色，跟破败的老墙正面对抗，反而把老墙衬出了尊严。地面与挡墙的毛石取自当地，运出去加工好再运回来；老窗户上的旧图案被提取出来，铺满 SPA、客房和别墅。</p>
+    <p>2020 年酒店摘掉国际品牌自己运营，到今天仍是行业里被反复研究的样本。</p>
+    <div class="take"><b>可迁移：</b>老建筑不能改结构时，就用一个纯色去对冲——颜色是最便宜也最强硬的「改造」。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QLSPbkQO4oOjr4xDP8RcShZfnQc" alt="西塘良壤酒店中央水庭院与古亭">
+    <figcaption>西塘 næra 良壤酒店中央水庭院，2019 年开业。建筑：<span class="q" tabindex="0" data-t="≈ 上海一带做江南地域建筑的独立事务所，以靠建筑创始人">李以靠／以靠建筑</span>；室内：琚宾；景观：庄镇光。摄影：井旭峰</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品二 · 度假酒店 · 2019</p>
+    <h3>为一座亭子，砍掉一半客房</h3>
+    <p>接手西塘这个四万平方米的酒店时，琚宾拿着一张 <span class="q" tabindex="0" data-t="≈ 苏州名园，以湖石假山著称，造园史上讲叠山的经典案例">环秀山庄</span> 的平面图去问业主：我们只此一次机会，你愿不愿意少掉一半客房？最后让出的是一个四千平方米的中央水院，水面上一座古亭，四周五个深色盒子错落临水。</p>
+    <p>入口那道弯折的竹编屏风是他的得意之笔——原本想用金属，后来换成非遗竹编，光从篾缝里漏进来，「朦胧」就成了这间酒店的基调。泳池底是艺术家 <span class="q" tabindex="0" data-t="≈ 国内抽象绘画代表，画「十」字三十多年，上海当代艺术圈的核心人物">丁乙</span> 的「十示」，六十四种图像元素重新拼合，瓷片在景德镇烧成。他还留了三个关键词：游园、倒影、朦胧。</p>
+    <div class="take"><b>可迁移：</b>敢跟业主谈「少做一半」，前提是你能用一张图说清那一半换来了什么。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BqETb41Uco0p6ixcjN6cdp4Bnvd" alt="HAUS ROYANA 北京旗舰店三层户外花园">
+    <figcaption>HAUS ROYANA 北京旗舰店三层户外花园。老红砖厂房改造，室内 1200 平方米。摄影：苏圣亮、Boris、Howie</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">作品三 · 品牌空间 · 2026</p>
+    <h3>把四合院的「向内」装进厂房</h3>
+    <p>北京 <span class="q" tabindex="0" data-t="≈ 北京朝阳的老厂房文创园，首钢园之外另一处工业遗存改造样本">郎园 Vintage</span> 的一栋老红砖厂房，改成高端系统家居品牌的旗舰店。他不做展厅，而是把四合院的围合与中轴线的纵深叠在一起，用「起承转合」串起洄游动线：一层一个厚重的圆厅定住精神，客厅餐厅书房卧室绕厅展开；二层回到日常秩序；三层向外借景，把老树梢与城市天际线拉进室内。</p>
+    <p>外立面用定制拼色红陶砖接续老砖的记忆，再插进阳极氧化铝板与古铜金属板。施工时一块大玻璃意外碎裂，评估之后被原样留下，成了一面冰裂纹的墙。</p>
+    <div class="take"><b>可迁移：</b>把地域性做成「秩序」而不是「装饰」——借的是围合与递进，不是符号。</div>
+  </div>
+</div>
+
+<h2><i>03 · 2026 这一年</i>一年之内，四个不同尺度的场地</h2>
+<p class="sub">从一千平方米的展厅，到五千七百平方米的会所。</p>
+
+<div class="box">
+  <p>年初深圳大疆天空之城的访客中心与「大疆小铺」落成，展柜取东方榫卯的做法，做成能随产品生长的模块系统，灯光请的是日本照明设计师 <span class="q" tabindex="0" data-t="≈ 日本照明设计师，东京站丸之内站舍的照明设计者">面出薰</span>。三月厦门石材展的「石无限」，他用一条窄廊引入，太湖石与透光石料分列两侧，尽头豁然开朗——把园林的曲径通幽压进一个展位。</p>
+  <p>年中北京中建紫京宸园·宸 CLUB 交付，五千七百平方米会所，三进礼序接立体游园，十五米全景玻璃对着四十五米叠瀑。年底成都国贸天樾锦颂发布，基地是旧茶厂，命题被写成「在繁华城市腹地安放一处精神栖居」。</p>
+  <p>另有一条更慢的线：纽约州北部一间一千零二十六平方米的艺术家工作室，从 2019 年谈到 2025 年业主入住，为两位七旬业主围合出几个朝向不同的庭院。</p>
+</div>
+
+<h2><i>04 · 对从业者</i>一套可以照着走的程序</h2>
+<p class="sub">不是学他的东方，是学他怎么定顺序。</p>
+
+<div class="box">
+  <p><b>主公式：先定人怎么走，再定空间怎么变，最后才定材料说什么。</b></p>
+  <ul>
+    <li><b>四个维度先过一遍。</b>场地与自然的关系、在地性、历史文脉、社会公共属性——这四条答不上来，风格讨论没有意义。</li>
+    <li><b>给转折留三个点。</b>入口的窄、中段的放开、尽头的借景。人的情绪是被尺度差推着走的，不是被装饰推着走的。</li>
+    <li><b>把艺术放进前期。</b>艺术顾问在方案阶段进场，比装修完了买画便宜，也更像样。</li>
+  </ul>
+</div>
+
+<h2><i>05 · 速览</i>其他动静</h2>
+<dl class="briefs">
+  <div><dt>2026.02</dt><dd>大疆访客中心与大疆小铺（深圳天空之城）公开，展柜体系取榫卯逻辑，做成可扩展模块。</dd></div>
+  <div><dt>2026.03</dt><dd>厦门国际石材展「第八届石无限产品设计展」，水平线任设计方，以「以石观园」为叙事，展期 3 月 16—19 日。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://www.cnhorizontal.com/" target="_blank" rel="noopener">水平线设计官网 cnhorizontal.com（作品按建成时间归档，含完整项目信息）</a></p>
+  <p><a href="https://www.bilibili.com/video/av376108390/" target="_blank" rel="noopener">B 站 ·《Yangshuo Sugar House 阳朔糖舍酒店》建筑影像，直向建筑出品，播放 1.6 万</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1WqJb6uEY3/" target="_blank" rel="noopener">B 站 ·《琚宾 Ju Bin》人物解析：糖舍、良壤、章堰文化馆串讲，2026 年 10 月发布</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1EkatzgEtE/" target="_blank" rel="noopener">B 站 ·《设计圈都在研究他？揭秘琚宾的设计哲学》深度访谈，2025 年 9 月发布</a></p>
+  <p><a href="https://www.douyin.com/search/%E7%90%9A%E5%AE%BE%20%E6%B0%B4%E5%B9%B3%E7%BA%BF" target="_blank" rel="noopener">抖音 · 检索「琚宾 水平线」看项目实拍与现场讲解</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 017 期 · 2026.12.26 · 事务所观察</p>
+  <p>资料来源：cnhorizontal.com · archiposition.com（有方）· gooood.cn · adstyle.com.cn · cfoundation.cn · znztv.com · cool-de.com · wonadea.com · zgsjlm.top</p>
+</div>
+
+</article>
+</body>
+</html>
