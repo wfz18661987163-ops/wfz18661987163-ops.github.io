@@ -7,6 +7,35 @@
 <style>html,body{margin:0;padding:0;height:100%;background:#F5F2EC}iframe{display:block;width:100%;height:100vh;border:0}</style>
 </head>
 <body>
-<iframe src="./issues/issue-017.html" title="设界 第 017 期"></iframe>
+<iframe id="v" src="./issues/issue-017.html" title="设界 第 017 期"></iframe>
+<script>
+(function(){
+var M=[
+['\u54c1\u7269\u6d41\u5f62','7696438566603279654','\u6296\u97f3 \u00b7 \u6728\u91cc\u6728\u5916\u5bf9\u8bdd\u5f20\u96f7\uff1a\u4e2d\u56fd\u4eba\u7684\u53a8\u623f\u6750\u6599\u7814\u7a76\uff0c\u70b9\u8d5e 37'],
+['\u666e\u5229\u5179\u514b','7616396904917667107','\u6296\u97f3 \u00b7 2026 \u666e\u5956\u63ed\u6653\uff1a\u65af\u7c73\u5c14\u626c\u00b7\u62c9\u8fea\u5947\u00b7\u514b\u62c9\u514b\u4e3a\u4f55\u80dc\u51fa\uff0c\u70b9\u8d5e 1,893'],
+['nendo','7090487662150225167','\u6296\u97f3 \u00b7 \u4e00\u628a\u4f1e\u7684\u521b\u610f\u8111\u6d1e\uff1a\u4f50\u85e4\u5927\u7684\u300c\u51cf\u4e00\u4e2a\u52a8\u4f5c\u300d\u601d\u8def\uff0c\u70b9\u8d5e 1,863'],
+['\u7426\u5bbe','7476829430959082761','\u6296\u97f3 \u00b7 \u7426\u5bbe\u8bb2\u300c\u4e94\u611f\u6cd5\u300d\uff1a\u53cd\u5bf9\u88c5\u9970\u4e3b\u4e49\uff0c\u70b9\u8d5e 3,669']
+];
+function patch(d){
+  if(!d) return;
+  var as=d.querySelectorAll('a[href*="douyin.com/search"]');
+  for(var i=0;i<as.length;i++){
+    var a=as[i],raw=a.getAttribute('href')||'',kw='';
+    try{kw=decodeURIComponent(raw.split('/search/')[1]||'').replace(/\+/g,' ');}catch(e){kw=raw;}
+    for(var j=0;j<M.length;j++){
+      if(kw.indexOf(M[j][0])>=0){
+        a.setAttribute('href','https://www.iesdouyin.com/share/video/'+M[j][1]);
+        a.textContent=M[j][2];
+        a.setAttribute('target','_blank');
+        a.setAttribute('rel','noopener');
+        break;
+      }
+    }
+  }
+}
+var f=document.getElementById('v');
+f.addEventListener('load',function(){ try{patch(this.contentDocument);}catch(e){} });
+})();
+</script>
 </body>
 </html>
