@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 018 期 · 一把圆规，量了七十二年</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 018 期 · 2026.12.27<br>奖项专题 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 奖项</p>
+<h1>一把<em>圆规</em>，<br>量了七十二年</h1>
+
+<div class="cover">
+  <div>
+    <p class="lead">2026 年 5 月 22 日，米兰 <span class="q" tabindex="0" data-t="≈ 相当于国内的工业设计博物馆，上海的「中国工业设计博物馆」一类">ADI 设计博物馆（ADI Design Museum）</span>，第 XXIX 届 <span class="q" tabindex="0" data-t="≈ 意大利的工业设计最高奖，地位类似国内的 DIA 中国设计智造大奖，但历史长得多">金圆规奖（Compasso d'Oro）</span>颁出：20 件产品、9 位终身成就、3 件「历史产品」。</p>
+    <p class="lead">这个 1954 年由 <span class="q" tabindex="0" data-t="≈ 意大利现代设计的总设计师，米兰倍耐力大楼与超轻椅 Superleggera 的作者">Gio Ponti（吉奥·庞蒂）</span>和 Alberto Rosselli（阿尔贝托·罗塞利）提议、<span class="q" tabindex="0" data-t="≈ 相当于国内的老牌高端百货，最早把设计当商品卖的那一批">La Rinascente（文艺复兴百货）</span>出资设立的奖，七十多年只做一件事：给意大利的工业设计立一把尺。</p>
+    <div class="nums">
+      <div><b>1954</b><span>设立年份</span></div>
+      <div><b>20</b><span>本届获奖产品</span></div>
+      <div><b>2,500</b><span>博物馆藏物件与文献</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YfIrbLSRbodw33xeX1OcdkCxnnf" alt="金圆规奖金色圆规奖杯">
+    <figcaption>金圆规奖奖杯。名字由设计师 Albe Steiner 定，圆规本体由 Alberto Rosselli 与 Marco Zanuso 设计——工具就是奖。图／ADI Design Museum</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 它怎么评</i>先攒两年的账，再由五个人结账</h2>
+<p class="sub">不是自由投稿，是一条两年的流水线。</p>
+
+<div class="box">
+  <p>它不开放海选。ADI（意大利工业设计协会）的常设观察站用两年时间滚动收录，先进入年鉴 <i>ADI Design Index</i>，再从中产生候选；最后由一个五人国际评审团定夺。2026 这届的评审是：Giovanna Carnevali（Expo 2030 利雅得设计负责人）、Lorenza Baroncelli（罗马 MAXXI 二十一世纪美术馆建筑与当代设计部总监）、Giovanni Brugnoli（意大利制造企业与能力基金会主席）、Luciano Galimberti（ADI 主席）、以及设计师 <span class="q" tabindex="0" data-t="≈ 英国极简产品设计的代表人物，无印良品、Flos 的常客">Jasper Morrison（贾斯珀·莫里森）</span>。</p>
+  <p>最要紧的一条：奖是发给<b>「产品＋一对关系」</b>。设计师和企业一起署名、一起上台，表彰的是设计文化与工业文化之间那场真实的合作——这也是它和多数奖项最不一样的地方。</p>
+  <p>今年的结果：20 件产品获奖、38 个荣誉提名、3 个青年奖、9 位终身成就奖，另有 3 件「历史产品」与 3 块纪念牌。</p>
+</div>
+
+<h2><i>02 · 三件 2026 获奖作品</i>一盏灯、一辆车、一件给难民的装备</h2>
+<p class="sub">品类跨度大到不像同一个奖，这正是它想说的。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ObdzbZFS4o9KuDxNLhFc2dGjnuh" alt="Bilboquet 台灯">
+    <figcaption>Bilboquet 台灯，Philippe Malouin 设计，Flos 出品。摄影／Leonardo Scotti</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">产品 · 灯具</p>
+    <h3>把童年玩具做成灯，功能就不用解释</h3>
+    <p>法国有种老玩具叫 bilboquet，一只球被绳子牵着，试图落进杯口。<span class="q" tabindex="0" data-t="≈ 常驻伦敦的加拿大裔产品设计师，擅长用最简单的几何体做家具与灯具">Philippe Malouin（菲利普·马卢安）</span>把这套结构直接搬成台灯：圆锥基座托一只圆筒灯头，靠磁吸固定，看上去随时会掉，其实稳得很。评审给的理由是「以惊喜为手段的秩序」。</p>
+    <div class="take"><b>可迁移：</b>当一个结构自带童年记忆，它就不需要说明书，也不需要装饰。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UZqJbBqEOo4NhOxTigmcMHdInNd" alt="Fiat Topolino 微型电动车">
+    <figcaption>Fiat Topolino，François Leboine 设计，<span class="q" tabindex="0" data-t="≈ 菲亚特、标致、雪铁龙等合并成的跨国汽车集团">Stellantis（斯泰兰蒂斯）</span> 出品。车长 2.535 米，L6e 轻型四轮，最高时速 45 公里。图／Fiat</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">产品 · 出行</p>
+    <h3>把「小」做成一套完整的语言</h3>
+    <p>名字取自 1936 年的老 Topolino——意大利人管它叫「小老鼠」。新款是纯电轻型四轮车：2.535 米长、最高 45 公里／时、续航约 75 公里，家用插座不到四小时充满。评审看中的不是参数，是它敢把速度、体量、身份全部降下来，还能让人一眼认出是菲亚特。</p>
+    <div class="take"><b>可迁移：</b>做减法最难的地方不是删功能，是删完还剩一个能被认出来的轮廓。</div>
+  </div>
+</div>
+
+<h2><i>03 · 三件「历史产品」</i>奖也能追认，追认的是判断力</h2>
+<p class="sub">今年新增的一类：颁给几十年前就已经成立的作品。</p>
+
+<div class="box">
+  <p>Sedia '64，AG Fronzoni 设计，<span class="q" tabindex="0" data-t="≈ 意大利以发掘新锐设计师著称的家具品牌，1980 年代设计画廊式的存在">Cappellini（卡佩里尼）</span> 出品，1964 年；Tavolo Eros，Angelo Mangiarotti 设计，Agape 出品，1971 年；Tavolo con ruote，Gae Aulenti 设计，FontanaArte 出品，1979 年。三件东西分属三种做法：一把只留四条腿和一块面的椅子、一张靠重力咬合的石桌、一张装着工业脚轮的玻璃桌。</p>
+  <p>把奖追认给它们，等于承认一件事：评判标准是会过期的，作品不会。当年这些设计都被认为「不像家具」，现在它们是教科书。</p>
+  <p><b>可迁移：</b>被否掉的方案先别扔——四十年后可能有人替它翻案，前提是它当年就解决了一个真问题。</p>
+</div>
+
+<h2><i>04 · 对从业者</i>读名单，比看颁奖礼有用</h2>
+<p class="sub">一份获奖名单能读出三个信号。</p>
+
+<div class="box">
+  <p><b>主公式：先看品类分布，再看谁与谁并列署名。</b></p>
+  <ul>
+    <li><b>边界在扩。</b>今年的获奖名单里有咖啡机、轮椅、铁路巡检机器人、自行车、微水泥、音响，还有米兰家具展的年度影响力报告、ATM 的城市文化项目、一本杂志的版面设计——「产品」早已不是物件。</li>
+    <li><b>可持续要看过程。</b>评审反复提到的不是材料有多绿，而是生产流程有没有真的变。</li>
+    <li><b>终身成就看的是产业角色。</b>九位得主里既有设计师，也有企业家和策展人：<span class="q" tabindex="0" data-t="≈ 意大利户外织物与家具品牌创始人，做色彩与耐候材料">Paola Lenti（葆拉·伦蒂）</span>、Alberto Meda（阿尔贝托·梅达）、Patrizia Moroso（帕特里齐亚·莫罗索）、Aldo Colonetti（阿尔多·科洛内蒂）。设计从来不是一个人的事。</li>
+  </ul>
+</div>
+
+<h2><i>05 · 速览</i>其他动静</h2>
+<dl class="briefs">
+  <div><dt>2026.04</dt><dd>本届候选作品展在 ADI 设计博物馆开幕，4 月 15 日至 6 月 4 日，与馆内约 2,500 件「金圆规历史收藏」并置展出。</dd></div>
+  <div><dt>2027</dt><dd>国际版 Compasso d'Oro International Design Award 第四届定于贝尔格莱德世博会期间举行，已开放报名。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://www.adi-design.org/" target="_blank" rel="noopener">ADI 意大利工业设计协会官网 adi-design.org（含历届获奖档案）</a></p>
+  <p><a href="https://www.adidesignmuseum.org/" target="_blank" rel="noopener">ADI 设计博物馆官网 adidesignmuseum.org（历史收藏与当期展览）</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7222575197583412515" target="_blank" rel="noopener">抖音 · ADI 博物馆馆长带看金圆规获奖作品，点赞 974</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7303041307218431258" target="_blank" rel="noopener">抖音 · 外滩 18 号「金圆规七十年」展现场记录，点赞 309</a></p>
+  <p><a href="https://www.bilibili.com/video/BV17f4y1f7c5/" target="_blank" rel="noopener">B 站 ·《意大利现代设计教父 Gio Ponti》，讲到他 1954 年参与创办此奖</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1NS4y1g76Y/" target="_blank" rel="noopener">B 站 ·《值得二刷的米兰 ADI 设计博物馆》，从草图到模型的陈列逻辑，UP 主 Viola小可</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 018 期 · 2026.12.27 · 奖项专题</p>
+  <p>资料来源：adi-design.org · adidesignmuseum.org · archives.rinascente.it · polimi.it · ingenio-web.it · luceweb.eu · designbestmagazine.com · furnishingidea.com · compassodorointernational.com</p>
+</div>
+
+</article>
+</body>
+</html>
