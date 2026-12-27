@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 019 期 · 先画一个人，再让它变成椅子</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 019 期 · 2026.12.28<br>人物专题 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 人物</p>
+<h1>先画一个人，<br>再让它<em>变成椅子</em></h1>
+
+<div class="cover">
+  <div>
+    <p class="lead">2026 年 4 月的米兰，<span class="q" tabindex="0" data-t="≈ 西班牙最出名的「艺术家型设计师」，国内常把他和 Philippe Starck 并列介绍">Jaime Hayon（亚米·海因）</span>同时在三个意大利老厂之间换手：给 Marsotto（马尔索托）凿大理石，给 Magis（马吉斯）滚塑料，给 Arflex（阿尔弗莱克斯）缝沙发。同一个月，<span class="q" tabindex="0" data-t="≈ 意大利马赛克品牌，国内高端泳池、卫浴拼花的常见供应商">Bisazza（碧莎）</span>七十周年的展厅里，他做的是一只马赛克蛋糕。</p>
+    <p class="lead">再往前两个月，马德里 <span class="q" tabindex="0" data-t="≈ 马德里卡斯特利亚纳大道上的老牌奢华酒店，相当于北京国贸一带的五星老店">Hotel Villa Magna（维拉玛格纳酒店）</span>的草坪上立起 8 米高的 <i>Love Catcher</i>——远看是青铜，近看是充气的。他把这组叫 <span class="q" tabindex="0" data-t="≈ 用轻软材料装成青铜、大理石的样子，视觉上重、实际上轻">Soft Bronze（软青铜）</span>。</p>
+    <div class="nums">
+      <div><b>1974</b><span>生于马德里</span></div>
+      <div><b>8 米</b><span>Love Catcher 高度</span></div>
+      <div><b>2021</b><span>西班牙国家设计奖</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/I4IubgUMRoUZh3xwsI6cxsr5nye" alt="Jaime Hayon 在瓦伦西亚工作室">
+    <figcaption>Hayon 在瓦伦西亚的工作室，桌面摊着色卡、草图与样块——他的流程总是先画，再谈工艺。摄影／Andrew Habeck</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 他是谁</i>滑板少年，把「像玩具」做成正经事</h2>
+<p class="sub">一条从马德里到特雷维索，再到瓦伦西亚的路线。</p>
+
+<div class="box">
+  <p>1974 年生于马德里，少年时迷滑板与涂鸦，先在马德里 <span class="q" tabindex="0" data-t="≈ 意大利办的设计学校，国内有合作校区，偏实务">IED（欧洲设计学院）</span>读工业设计，再去巴黎 <span class="q" tabindex="0" data-t="≈ 法国国立高等装饰艺术学院，相当于国内的中央美院＋清华美院的设计系">ENSAD（国立高等装饰艺术学院）</span>续读。1997 年进 <span class="q" tabindex="0" data-t="≈ 贝纳通办的设计与传播研究中心，相当于企业自办的设计研究院">Fabrica（法布里卡）</span>，二十几岁就管起设计部门，一直到 2003 年。</p>
+  <p>2001 年成立 Hayon Studio，落脚瓦伦西亚，另在巴塞罗那与特雷维索设办公室。真正把他推到台前的是 2003 年伦敦 David Gill 画廊的个展「Mediterranean Digital Baroque（地中海数字巴洛克）」——陶瓷、家具、装置混在一起摆，界线当场被搅乱。此后是 2006 年给 <span class="q" tabindex="0" data-t="≈ 西班牙老牌家具编辑品牌，靠设计师署名做卖点，类似国内的设计师联名款路子">BD Barcelona（BD 巴塞罗那）</span>的 Showtime 系列、2013 年给 <span class="q" tabindex="0" data-t="≈ 丹麦百年家具厂，国内买经典款椅子常遇到它">Fritz Hansen（弗里茨·汉森）</span>的 Ro 椅、2013 年给 &amp;Tradition 的 Catch 扶手椅。2021 年，他拿到西班牙国家设计奖。</p>
+  <p>他不掩饰自己更愿意当「artist-designer」：作品先进画廊、再进博物馆，最后才变成目录里的货号。2018 年马德里设计节给他办了西班牙首个回顾展 <i>Backstage</i>，策展人 Ana Domínguez Siemens 把他的草稿、色卡、失败样品一并挂上墙——那才是他真正的手艺所在。</p>
+</div>
+
+<h2><i>02 · 2026 三件</i>石头、塑料、空气</h2>
+<p class="sub">同一套语汇，三种材料，三种价钱。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Wqu0beA8QoK1E2xJgwhcPti2nch" alt="Archeo 边几凳，苔绿色">
+    <figcaption>Archeo 边几凳，Jaime Hayon 设计，Magis 出品，2026。滚塑聚乙烯一次成形，草茵绿／赤陶橘／岩石灰三色。图／Magis</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">产品 · 塑料</p>
+    <h3>让塑料看起来被风雨磨了三十年</h3>
+    <p>为 Magis 做的 <i>Archeo</i> 是一只 38.7 厘米高的边几，也能当凳子。做法是滚塑聚乙烯：一次成形，表面刻意做得不规则，光一挪，影子就换一个形状，看起来像从土里挖出来的石器。室内外都能放，价格落在可量产的那一档。他说这是「一件还没发生的历史」。</p>
+    <div class="take"><b>可迁移：</b>想让人相信材料「老」，别靠贴皮做旧——靠模具做出不对称，让光替你讲时间。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NGQWbaz6NomJUtxwK9lcEegqn7u" alt="Love Catcher 雕塑，马德里">
+    <figcaption>Love Catcher，2026 年 2 月 18 日在马德里 Villa Magna 花园揭幕，Soft Bronze 系列。人被做成鸟，举着一颗心。图／Madrid Design Festival</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">公共艺术 · 空气</p>
+    <h3>八米高的「青铜」，其实会漏气</h3>
+    <p>这是他在西班牙展出的第一件大尺度雕塑（据 <i>Interior Design</i>）。人鸟混合的形象踮脚举心，材质是充气的，表面做成青铜色。他说想谈的不是重量，是「爱不是被动状态，是要伸手去够的动作」；远看是纪念碑，近看风一吹就晃。</p>
+    <div class="take"><b>可迁移：</b>公共艺术不必赢在体量，赢在反差——远看庄严、近看轻飘，人才会走近两步。</div>
+  </div>
+</div>
+
+<h2><i>03 · 方法</i>先拟人，再交给工厂</h2>
+<p class="sub">他不是在造型，是在给物件排戏。</p>
+
+<div class="box">
+  <p><b>主公式：先画一个有姿势的角色，再把它拆成能生产的功能。</b></p>
+  <ul>
+    <li><b>先拟人。</b>Ro 椅的喇叭腿、Archeo 的扭腰、Love Catcher 的踮脚——都先有一个身体动作，功能是后来配上去的。</li>
+    <li><b>把工厂当合作者。</b>为了那层石纹，Magis 重新研究滚塑；为了 20×20 毫米的马赛克，Bisazza 配合他把蛋糕做成建筑；为了坐感，Arflex 用可变密度填充。工艺参数是谈出来的，不是画出来的。</li>
+    <li><b>色彩当结构。</b>他的配色从来不是装饰：一块草茵绿压住底座、一圈砖红包住边缘，重量感就是靠颜色分出来的。</li>
+  </ul>
+  <p>代价是慢。一件东西从草图到上市常要两三年，但同一套语汇（鸟、心、圆、齿状裙边）在不同品牌之间反复出现，于是隔着一屋子家具也能一眼认出是他。</p>
+</div>
+
+<h2><i>04 · 速览</i>其他动静</h2>
+<dl class="briefs">
+  <div><dt>2026.04</dt><dd>Bisazza 七十周年项目 <i>Felicidades</i>：把庆祝蛋糕做成马赛克建筑，放在米兰 Via Solferino 22 旗舰店；既是品牌七十周年，也是他与 Bisazza 合作二十年。</dd></div>
+  <div><dt>2026 春</dt><dd><i>Treboli</i> 沙发为 Arflex 而作：四叶草形椅腿、圆润模块、可变密度填充，把 1950 年代的意式曲线重做了一遍。</dd></div>
+  <div><dt>2026.06</dt><dd>马德里 Premios Escala 室内设计奖颁出「国家卓越奖」给他，颁奖地在皇家挂毯厂（Real Fábrica de Tapices）。</dd></div>
+  <div><dt>2026.10</dt><dd>为 Viccarbe 的 Aleta 系列加三个变体（Plus、Mini Lounge、Executive Low），沿用 2017 年那条「鲨鱼背鳍」轮廓线，只调比例不改线条。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://hayonstudio.com/" target="_blank" rel="noopener">Hayon Studio 官网 hayonstudio.com（作品档案与展览年表）</a></p>
+  <p><a href="https://www.magisdesign.com/" target="_blank" rel="noopener">Magis 官网 magisdesign.com（Archeo 产品页与工艺说明）</a></p>
+  <p><a href="https://www.arflex.it/" target="_blank" rel="noopener">Arflex 官网 arflex.it（Treboli 沙发系列）</a></p>
+  <p><a href="https://www.bisazza.com/" target="_blank" rel="noopener">Bisazza 官网 bisazza.com（七十周年项目与马赛克工艺）</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7239917293227085113" target="_blank" rel="noopener">抖音 · 「设计圈的鬼才」Jaime Hayon 作品合集，点赞 12</a></p>
+  <p><a href="https://www.bilibili.com/video/av25388003/" target="_blank" rel="noopener">B 站 · 上海艺仓美术馆「亚米·海因的设计狂想」亚洲巡回展现场 VLOG，UP 主 Sayen_ZSY，播放 120</a></p>
+  <p><a href="https://www.bilibili.com/video/av23064183/" target="_blank" rel="noopener">B 站 · 同展实拍《亚米·海因的狂想世界》，UP 主 猫猫爱豆豆</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 019 期 · 2026.12.28 · 人物专题</p>
+  <p>资料来源：hayonstudio.com · whitewall.art · 25gramos.com · magisdesign.com · glocal.mx · nordic.com.tw · bisazza.com · posh.it · interiordesign.net · archipanic.com · gandgmagazine.eu · harpersbazaar.com · viccarbe.com · ondacero.es · revistahostelpro.com · archiproducts.com</p>
+</div>
+
+</article>
+</body>
+</html>
