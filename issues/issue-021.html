@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 021 期 · 先写剧本，再挑材料</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 021 期 · 2026.12.30<br>国外事务所与酒店 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 事务所</p>
+<h1>先写剧本，<br><em>再挑材料</em></h1>
+
+<div class="cover">
+  <div>
+    <p class="lead">2026 年 12 月 15 日，箱根小涌谷。那片地原是三井家族的几座别墅，如今开出 126 间客房，每间都带一池引自园内的天然温泉。做室内的是 <span class="q" tabindex="0" data-t="≈ 全球高端酒店室内做得最多的那一批事务所，相当于国内 CCD、杨邦胜这一档，但跨三大洲">Yabu Pushelberg（雅布·普歇尔伯格）</span>——多伦多与纽约双工作室，1980 年创立。</p>
+    <p class="lead">他们给箱根写的头一句话不是风格，是雾。大堂那道<span class="q" tabindex="0" data-t="≈ 日本传统的细木格栅工艺，相当于中国木作的棂花格，但更细、更密">组子（kumiko）</span>格栅的纹样，取自清晨的山雾与温泉升起的水汽。<b>先定一个剧情，再决定用什么材料演它。</b></p>
+    <div class="nums">
+      <div><b>1980</b><span>创立年份</span></div>
+      <div><b>126</b><span>箱根客房数（全部带私汤）</span></div>
+      <div><b>16+</b><span>在做的国家</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q2PpbuwdmoeXpExQsqfcemM6n4c" alt="三井箱根酒店客房">
+    <figcaption>三井箱根酒店客房，日本箱根，2026 年 12 月开业。床头背板是与大堂同一套组子纹路，阁楼式木顶压暗，光只落在榻与茶几上。图／Marriott International</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 他们是谁</i>从鞋店柜台，做到酒店专家</h2>
+<p class="sub">两个人，一间工作室，四十多年只做一件事：把空间变成可被记住的场面。</p>
+
+<div class="box">
+  <p>乔治·雅布（George Yabu）与格伦·普歇尔伯格（Glenn Pushelberg）1972 年在多伦多一间设计学校认识，1980 年合伙开了工作室。头十年靠零售吃饭：商场鞋店、干洗店都做。转折是进了美国——<span class="q" tabindex="0" data-t="≈ 纽约第五大道那家百年百货，相当于北京 SKP 在百货里的位置">Bergdorf Goodman（波道夫·古德曼）</span>的化妆品层、Barneys（巴尼斯）、曼哈顿下城的 Tiffany。</p>
+  <p>1998 年，多伦多餐厅 Monsoon（季风）拿了 <span class="q" tabindex="0" data-t="≈ 美国餐饮界的学院奖，相当于国内的餐厅设计年度大奖">James Beard 基金会</span>的餐厅设计奖。2000 年，喜达屋的老板 Barry Sternlicht（巴里·斯特恩利希特）找上门，让他们做时代广场 <span class="q" tabindex="0" data-t="≈ 喜达屋当年的设计酒店品牌，相当于国内最早那批主打设计感的精品酒店">W 酒店</span>——只给一年，正常要三到五年。此后主线彻底转向酒店：四季、圣瑞吉、柏悦、文华东方、半岛，零售线则给 LV、连卡佛（Lane Crawford）做。</p>
+  <p>2014 年两人获加拿大勋章官佐，另进过 Interior Design 名人堂与 AD100 名人堂；2024 年过了 45 周年。两人现在的班子分七个组，室内、建筑、产品一起做。</p>
+  <div class="take"><b>可迁移：</b>别把「风格」当谈判起点。先问业主敢不敢让你讲一个故事、给不给你一年以上的工期——这两个答案决定项目能做到什么程度。</div>
+</div>
+
+<h2><i>02 · 手艺</i>高级藏在材料里，不藏在装饰上</h2>
+<p class="sub">他们给自己这套做法起了个名字：「high humble」——高处的朴素。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NvMZbgu9AoqGXhxQyAvcuDBJnAg" alt="纽约柏悦酒店宴会厅">
+    <figcaption>纽约柏悦宴会厅，2014 年开业。整面墙是背光缟玛瑙，正中一幅白树艺术装置；厅不大，靠这面墙发光。摄影／官方图</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">材料 · 光</p>
+    <h3>不做最大的厅，做最美的那面墙</h3>
+    <p>纽约柏悦在 One57 里，210 间房、350 件当代艺术，入口甚至不设前台，工作人员拿平板办理入住——2014 年这么做算超前。最被记住的是宴会厅：面积拼不过会展中心，就把预算压在一整面背光缟玛瑙上，让石头自己亮。</p>
+    <p>雅布的说法是「你可以把任何材料做高级」：木纹要挑到最好那一面，混凝土也能很性感——他举了斯里兰卡建筑师杰弗里·巴瓦（Geoffrey Bawa）。所以他们的奢华不靠堆装饰，靠材质本身的密度和光的角度。</p>
+    <div class="take"><b>可迁移：</b>把「最贵的一次」只做一处，放在人一定会停下来看的位置；十种材料都平平，不如一种材料发光。</div>
+  </div>
+</div>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VR8Bb4xi3o2AZQxZQtgc2ZvunRb" alt="巴黎莎玛丽丹百货中庭">
+    <figcaption>莎玛丽丹中庭，巴黎，2021 年重开。金箔栏杆、橡木台阶与 2,300 片玻璃的穹顶被原样修复，新增的水磨石地面抽象自巴黎的鹅卵石街面。摄影／Gonzalo Fuentes，Reuters</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">改造 · 动线</p>
+    <h3>不复刻样式，复刻「走法」</h3>
+    <p>2021 年，LVMH 把塞纳河边的 <span class="q" tabindex="0" data-t="≈ 巴黎的老牌百货，相当于上海的市百一店那个级别，但被列为历史建筑">La Samaritaine（莎玛丽丹）</span>重新开出来：16,000 片金箔、270 级橡木台阶、2,300 片安全玻璃的穹顶，全是修复；室内动线交给他们。</p>
+    <p>他们没在旧样式上再加一层复古，而是把「逛街」这件事本身翻译成材料：水磨石地面做成抽象鹅卵石，街灯做成弯下来的花束，自称取的是「漫游者」（Flâneur）的视角——人在巴黎本来怎么走，进了店还怎么走。</p>
+    <div class="take"><b>可迁移：</b>老建筑改造先做一件事：把原来的人流走一遍、画下来，新设计顺着这条线走，而不是先挑石材。</div>
+  </div>
+</div>
+
+<h2><i>03 · 这一年</i>三件新作，一条线</h2>
+<p class="sub">箱根写地方，东京写生理，利雅得写待客。</p>
+
+<div class="box">
+  <ul>
+    <li><b>12 月 15 日 · 箱根。</b><span class="q" tabindex="0" data-t="≈ 万豪旗下的一条奢华软品牌线，酒店各自有地方性格，不像连锁那样整齐">HOTEL THE MITSUI HAKONE（三井箱根酒店）</span>开业，14 公顷林地里 126 间房，240 平方米总统套、217 平方米别墅，全部带私汤。两样本地手艺：箱根的<span class="q" tabindex="0" data-t="≈ 箱根特有的拼木工艺，用不同木材拼出几何图案，相当于中国的百宝嵌简化版">寄木细工（yosegi-zaiku）</span>与组子格栅，前者做家具面，后者做隔断。</li>
+    <li><b>7 月 · 东京。</b><span class="q" tabindex="0" data-t="≈ 万豪的主力商务奢华品牌，相当于国内五星商务酒店里最稳的那一档">JW 万豪</span>东京店开出「Mindful Rooms」：按时区的昼夜节律照明、家具朝自然光摆、声学测绘、气味设计；走廊故意做成错位而不是一通到底，让人不自觉放慢。</li>
+    <li><b>2 月 · 利雅得。</b><span class="q" tabindex="0" data-t="≈ 沙特新成立的国营航空公司，相当于国内的国航，但定位数字化原生">Riyadh Air（利雅得航空）</span>首个贵宾厅 Hafawa Lounge（哈法瓦酒廊），约 2,000 平方米、容 370 人。没做成一个大开间，而是「一间间房间拼成的家」：石灰石、橡木、肌理灰泥。</li>
+  </ul>
+</div>
+
+<h2><i>04 · 行业观察</i>剧场派，开始上指标了</h2>
+<p class="sub">上一期讲的两条路，正在合流。</p>
+
+<div class="box">
+  <p>上一期把酒店设计分成「在地建造派」和「品牌剧场派」。雅布这一派属于后者的顶级选手：先有剧情，再有房间。2026 年能看到的变化是——<b>剧情里开始出现可测量的词。</b></p>
+  <p>过去讲氛围、讲叙事；现在讲昼夜节律、讲混响时间、讲走廊偏移多少度让人慢下来。健康从「配一个 SPA」变成「房间本身就是恢复装置」，室内设计师得跟灯光、声学、暖通顾问坐在同一张桌子上画图。对国内做高端项目的意义很直接：甲方开始拿「住得好不好」当验收标准，不只是「看上去贵不贵」。</p>
+  <p>两派也不是对立的。箱根这单两头都占：地是三井家的旧别墅地，材料是本地寄木与组子，剧本写的是雾和水汽——<b>剧场搭在真地方上，才不飘。</b></p>
+</div>
+
+<h2><i>05 · 速览</i>一条时间线</h2>
+<dl class="briefs">
+  <div><dt>1980</dt><dd>雅布与普歇尔伯格在多伦多合伙开工作室，头十年靠零售项目立身。</dd></div>
+  <div><dt>1998</dt><dd>多伦多 Monsoon 餐厅获 James Beard 基金会餐厅设计奖，餐饮线被看见。</dd></div>
+  <div><dt>2000</dt><dd>时代广场 W 酒店，一年工期做完；此后重心从零售转到酒店。</dd></div>
+  <div><dt>2014</dt><dd>纽约柏悦开业（One57 内、210 间房），同年两人获加拿大勋章官佐。</dd></div>
+  <div><dt>2021</dt><dd>LVMH 莎玛丽丹重开，室内动线与地面、灯具由他们重做。</dd></div>
+  <div><dt>2026.12</dt><dd>三井箱根酒店开业，126 间房全部带私汤，是他们在日本的最新一单。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://www.yabupushelberg.com/" target="_blank" rel="noopener">Yabu Pushelberg 官网（项目档案与产品合作）</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7283108013039160613" target="_blank" rel="noopener">抖音 · 19 分钟解析北京丽思卡尔顿（雅布设计），点赞 1655</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1QJVy65Ea6/" target="_blank" rel="noopener">B 站 · 子豪 piu：曼谷柏悦十年回看，从 Naga 阶梯走廊到弧面玻璃（2026.06）</a></p>
+  <p><a href="https://www.bilibili.com/video/av370344142/" target="_blank" rel="noopener">B 站 · Designwire 设计腕儿《大师说》第一话：Yabu Pushelberg 谈奢华与深圳柏悦</a></p>
+  <p><a href="https://www.prnewswire.com/apac/news-releases/the-luxury-collection-debuts-in-hakone-with-the-opening-of-hotel-the-mitsui-hakone-a-luxury-collection-hotel--spa-302967181.html" target="_blank" rel="noopener">三井箱根酒店开业公告（客房数、面积与手艺来源）</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 021 期 · 2026.12.30 · 国外事务所与酒店</p>
+  <p>资料来源：yabupushelberg.com · prnewswire.com · hypebeast.com · lifestyleasia.com · surfacemag.com · architecturalrecord.com · commercialinteriordesign.com · hospitalitydesign.com · wwd.com · archpaper.com · ft.com · reuters.com · bilibili.com</p>
+</div>
+
+</article>
+</body>
+</html>
