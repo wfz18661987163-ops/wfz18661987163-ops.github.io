@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设界 · 第 023 期 · 浪漫是门手艺</title>
+<style>
+:root{--paper:#F5F2EC;--ink:#1B1A17;--accent:#A8432A;--mute:#6E675C;--line:rgba(27,26,23,.16)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 90px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,67,42,.4)}
+a:hover{border-bottom-color:var(--accent)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 0 12px;border-bottom:2px solid var(--ink)}
+.brand{font-size:27px;font-weight:700;letter-spacing:.18em}
+.brand span{font-family:system-ui,"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--mute);margin-left:10px}
+.meta{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.1em;color:var(--mute);text-align:right;line-height:1.7}
+.kicker{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--accent);margin:40px 0 10px}
+h1{font-size:44px;line-height:1.22;margin:0 0 18px;font-weight:700;letter-spacing:.02em}
+h1 em{font-style:normal;color:var(--accent)}
+.cover{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:end;margin-top:6px}
+.lead{font-size:17.5px;line-height:1.86;margin:0 0 16px}
+.lead b{font-weight:700}
+.cover figure{margin:0}
+.cover img{width:100%;display:block}
+figcaption{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;line-height:1.65;color:var(--mute);margin-top:8px}
+.nums{display:flex;gap:30px;margin:26px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{flex:1}
+.nums b{display:block;font-size:30px;line-height:1.1;color:var(--accent);font-weight:700}
+.nums span{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+h2{font-size:24px;margin:62px 0 6px;font-weight:700;letter-spacing:.03em}
+h2 i{font-style:normal;font-family:system-ui,sans-serif;font-size:11px;color:var(--accent);letter-spacing:.22em;display:block;margin-bottom:8px}
+.sub{font-family:system-ui,"PingFang SC",sans-serif;font-size:12.5px;color:var(--mute);margin:0 0 26px;letter-spacing:.03em}
+.step{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:start;margin:0 0 46px;padding-top:26px;border-top:1px solid var(--line)}
+.step:nth-child(even) figure{order:2}
+.step figure{margin:0}
+.step img{width:100%;display:block}
+.step .txt{padding-top:2px}
+.step h3{font-size:20px;margin:0 0 4px;line-height:1.4}
+.step .tag{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--accent);margin:0 0 12px}
+.step p{font-size:15.6px;line-height:1.86;margin:0 0 12px;text-align:justify}
+.take{font-family:system-ui,"PingFang SC",sans-serif;font-size:13.4px;line-height:1.75;color:var(--ink);background:rgba(168,67,42,.07);border-left:3px solid var(--accent);padding:11px 14px}
+.take b{color:var(--accent)}
+.box{border:1px solid var(--ink);padding:24px 26px;margin:34px 0}
+.box .h{font-family:system-ui,"PingFang SC",sans-serif;font-size:11px;letter-spacing:.24em;color:var(--accent);margin:0 0 12px}
+.box p{font-size:16px;line-height:1.9;margin:0 0 12px}
+.box ul{margin:0;padding-left:1.15em;font-size:15.4px;line-height:1.9}
+.box li{margin:0 0 7px}
+.briefs{border-top:2px solid var(--ink);margin-top:16px}
+.briefs div{display:grid;grid-template-columns:112px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.briefs dt{font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.08em;color:var(--accent);padding-top:3px}
+.briefs dd{margin:0;font-size:15.2px;line-height:1.8}
+.links{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.links p{margin:0 0 9px;font-family:system-ui,"PingFang SC",sans-serif;font-size:13px;line-height:1.7}
+.links .h{font-size:10.5px;letter-spacing:.24em;color:var(--accent);margin-bottom:10px}
+.colophon{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);font-family:system-ui,"PingFang SC",sans-serif;font-size:11.5px;line-height:1.9;color:var(--mute)}
+.q{border-bottom:1px dotted var(--accent);cursor:help;position:relative;color:inherit}
+.q::after{content:attr(data-t);position:absolute;left:0;bottom:1.9em;z-index:9;width:max-content;max-width:min(20em,74vw);background:#221F1B;color:#F7F4EE;font-family:system-ui,"PingFang SC",sans-serif;font-size:12.2px;font-weight:400;line-height:1.66;letter-spacing:0;padding:9px 12px;border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .16s,transform .16s}
+.q:hover::after,.q:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+@media (max-width:820px){
+ h1{font-size:30px}
+ .cover,.step{grid-template-columns:1fr;gap:18px}
+ .step:nth-child(even) figure{order:0}
+ .nums{flex-wrap:wrap;gap:18px}
+ .briefs div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+<article class="wrap">
+
+<div class="mast">
+  <div class="brand">设界<span>SHEJIE DAILY</span></div>
+  <div class="meta">第 023 期 · 2027.01.01<br>封面故事 · 人物 · 阅读约 4 分钟</div>
+</div>
+
+<p class="kicker">封面故事 · 人物</p>
+<h1>浪漫是<br><em>门手艺</em></h1>
+
+<div class="cover">
+  <div>
+    <p class="lead">2026 年 12 月 4—8 日，广州设计周。荷兰设计师 <span class="q" tabindex="0" data-t="≈ 相当于国内的梁志天那一代：设计师兼品牌主理人，作品从家具一路做到酒店与城市">Marcel Wanders（马塞尔·万德斯）</span>站在自家瓷砖展馆前，身后是一道鹦鹉螺形状的曲面墙。这是他这一年在中国的第二场亮相。</p>
+    <p class="lead">63 岁。三十年前，他用一根打结的绳子做出 Knotted Chair（绳结椅），从此被叫作「荷兰设计标签」。今天他手里有一个 25 年的品牌 <span class="q" tabindex="0" data-t="≈ 相当于国内把家具、灯具、地毯做成完整生活方式品牌的那一类公司，如半木、HC28 的高端线">Moooi（摩伊）</span>、一条刚发布的建筑照明轨道，和一批卖到中国的高端瓷砖——<b>浪漫在他这儿，是一门能量产的手艺。</b></p>
+    <div class="nums">
+      <div><b>1996</b><span>一把绳椅，国际成名</span></div>
+      <div><b>2001</b><span>参与创立 Moooi</span></div>
+      <div><b>25</b><span>Moooi 到今天的年头</span></div>
+    </div>
+  </div>
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OVjQbVLMvoajBQx4oxucwKQPnWf" alt="Marcel Wanders 肖像">
+    <figcaption>Marcel Wanders（马塞尔·万德斯），1963 年生于荷兰 Boxtel，1988 年毕业于阿纳姆艺术学院。图／Dezeen 资料肖像</figcaption>
+  </figure>
+</div>
+
+<h2><i>01 · 一根绳子</i>椅子不是做出来的，是坠出来的</h2>
+<p class="sub">1996 年那张椅子，方法比造型更值得记。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Dk6rbW22mobWtbxi6mdcwsfjnBe" alt="Knotted Chair 绳结椅">
+    <figcaption>Knotted Chair（绳结椅），1996，为 <span class="q" tabindex="0" data-t="≈ 相当于国内最早那批实验性设计团体，用便宜材料做观念家具">Droog Design（楚格设计）</span> 而作，后由 <span class="q" tabindex="0" data-t="≈ 相当于国内把设计师实验款做成量产高端家具的品牌">Cappellini（卡佩里尼）</span> 量产。图／Dezeen</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">产品 · 1996</p>
+    <h3>用吊床的做法，做一把能坐的椅子</h3>
+    <p>材料不像家具：芳纶纤维裹着碳芯，像编吊床一样手工打结，编成一把椅子的软网。它软塌塌的，坐不了人。转折在下一步——整张网浸环氧树脂，挂上木架，让重力把椅面坠成最终的形状，再送进约 80℃（176°F）的烘箱固化。绳子从软到硬，形态是<b>落出来的</b>，不是刻出来的。</p>
+    <p>这套流程被 MoMA 记作「Dry Tech」：饱和、成型、干燥，全程低能耗。Cappellini 1997 年起限量生产 1000 件；如今 MoMA、蓬皮杜、芝加哥艺术博物馆都有藏品。Wanders 自己的说法很朴素：「一条绳子变稳了，我们能坐上去，那是个小奇迹。」</p>
+    <div class="take"><b>可迁移：</b>想让材料「变」，先别加设备；找一个它自己愿意定型的姿势。</div>
+  </div>
+</div>
+
+<h2><i>02 · 装饰的方法</i>不是贴花，是给房间定一个主角</h2>
+<p class="sub">他做的酒店，第一眼必须让人「哇」一声，第二眼还得住得下去。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KSmHbBaiGo6q25xQvFHcickEnpf" alt="Mondrian Doha 大堂">
+    <figcaption>Mondrian Doha（多哈蒙德里安酒店）中庭，2017。白色巨型立柱如伞盖撑起玻璃穹顶，黑色旋梯盘绕而上，地毯是密集花卉构图。图／Marcel Wanders 工作室</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">室内 · 2017</p>
+    <h3>先写故事，再定材料</h3>
+    <p>多哈这间酒店的大堂，尺度被故意做「错」：柱头像天鹅颈，楼梯像一条盘上去的黑绸带，地面铺满花纹。夸张，但动线清楚——人一进门就被领着走。同一套办法用在阿姆斯特丹的 <span class="q" tabindex="0" data-t="≈ 相当于国内的精品设计酒店，如安缦之外的都市精品线">Andaz（安达仕）</span>（2012）：整间酒店讲一个「荷兰往事」的故事，墙面是代尔夫特蓝的巨幅图像，客房却安静克制。</p>
+    <p>他的顺序是先有叙事，再挑材料与图案；图案不是装饰，是承担动线、尺度与记忆的构件。所以他的「装饰主义」不平均用力：<b>一个空间只设一个主角面，其余退到背景。</b></p>
+    <div class="take"><b>可迁移：</b>想做浓郁，先定「哪一面墙值得被记住」，其余全部做减法。</div>
+  </div>
+</div>
+
+<h2><i>03 · 今年</i>25 年，一次银色，一条灯轨</h2>
+<p class="sub">2026 年两件事：品牌过生日，他第一次做建筑照明。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QHalbotc6o2SCQxlWhIcVbqXnsd" alt="Moooi 25 周年挂毯">
+    <figcaption>Moooi 25 周年现场，荷兰艺术家 Mart Veldhuis 的巨幅挂毯，用图形化图案把品牌 25 年画成一张图。2026 年 4 月，米兰 Superstudio Più（超级工作室）。图／Dezeen</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">品牌 · 2026</p>
+    <h3>回到第一次参展的地方</h3>
+    <p>2026 年 4 月米兰设计周，Moooi 回到 <span class="q" tabindex="0" data-t="≈ 相当于米兰设计周里的「主场馆」，品牌首展都在这里">Superstudio Più（超级工作室）</span>——25 年前第一次参展的场地。整场用粗糙反光的银色包起来，开幕夜有一场编舞演出，灵感来自法国编舞家 <span class="q" tabindex="0" data-t="≈ 相当于国内做「身体与空间」跨界的那类剧场创作者">Yoann Bourgeois（约安·布尔乔亚）</span>。新品里有 Yves Béhar 的 Peaks 模块沙发、Kilian Vos 的 Future Fossils 地毯，还有 <span class="q" tabindex="0" data-t="≈ 相当于国内给品牌定年度色的趋势机构，如中国流行色协会">Li Edelkoort（利·埃德尔库特）</span> 定的「Tin Age」锡灰。</p>
+    <p>Wanders 对这批新品的评价很能说明品牌逻辑：「它们来自完全不同的脑袋。Moooi 不是一个声音，是很多声音在一起。」</p>
+  </div>
+</div>
+
+<div class="box">
+  <p class="h">同一年 · 第一次做建筑照明</p>
+  <p>2026 年 11 月，Moooi 发布 Architectural Lighting 系列，首作 Powerline 是一条 48V 轨道，几何取自输电铁塔——上下两面都能供电，直线段与 90° 转角可拼成连续回路。配套两件灯具：Tipsy Potoo 射灯与 Fat Potoo 筒灯，造型是「停在电线上的鸟」。轨道与照明技术与 <span class="q" tabindex="0" data-t="≈ 相当于国内做商业照明系统的工程品牌，如西顿、雷士的工程线">Intra lighting（因特拉照明）</span> 合作，装饰灯也能挂上同一条轨。</p>
+  <p>这意味着 Moooi 从「表达性物件」扩到「完整照明系统」：装饰与建筑照明不再两套语言。对一个靠想象力起家的品牌，这是它 25 年后最务实的一步。</p>
+  <div class="take"><b>可迁移：</b>品牌做久了，护城河不是风格，是把「多声部」变成组织能力——谁都能出奇，难的是让奇想落到系统里。</div>
+</div>
+
+<h2><i>04 · 行业观察</i>瓷砖为什么愿意买一个设计师的名字</h2>
+<p class="sub">12 月的广州，一场材料品牌与设计师的联名，比风格更值得看。</p>
+
+<div class="step">
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WAv8bBmL4onstTx7ilVcbfsDnRf" alt="石光回响展馆">
+    <figcaption>「石光回响·Echoes of Time」展馆，<span class="q" tabindex="0" data-t="≈ 相当于国内的东鹏、马可波罗这一档建陶品牌">L&amp;D 唯美陶瓷</span> × Marcel Wanders，2026 年 12 月广州设计周。图／中国陶瓷网</figcaption>
+  </figure>
+  <div class="txt">
+    <p class="tag">材料 · 2026</p>
+    <h3>把化石的纹路切下来，贴在墙上</h3>
+    <p>这次联名出了两组：鹦鹉螺岩取自地质年代与远古生命的螺旋，火山岩花取自地中海神话里「风来才开」的银莲花。做法是把化石纹路切片、放大，用蜜蜡釉、深数码与胶水定位干粒做出可触摸的起伏——光走上去会亮起来。</p>
+    <p>对材料品牌，买的不是一个签名，是<b>一段能复述的来历</b>。瓷砖从「功能建材」往「空间美学载体」挪，靠的正是这种叙事：客户问这块板子为什么贵，答案不是参数，是一个故事加一层肌理。</p>
+    <p>对设计师，位置也跟着变：从在样板间里「选样」，变成替材料「翻译」——把品牌想讲的东西，翻成空间里能用的一句话。</p>
+    <div class="take"><b>可迁移：</b>材料商真正缺的不是图案，是一句业主听得懂、销售复述得出的来历。</div>
+  </div>
+</div>
+
+<h2><i>05 · 速览</i>一条时间线</h2>
+<dl class="briefs">
+  <div><dt>1963</dt><dd>生于荷兰 Boxtel；1988 年毕业于阿纳姆艺术学院。</dd></div>
+  <div><dt>1996</dt><dd>Knotted Chair 发表，与代尔夫特理工大学航空系合作材料。</dd></div>
+  <div><dt>2001</dt><dd>与 Casper Vissers 共同创立 Moooi，任创意总监与业主。</dd></div>
+  <div><dt>2006 / 2018</dt><dd>获 Elle Decoration 国际设计师；入选美国《Interior Design》名人堂。</dd></div>
+  <div><dt>2024</dt><dd>布达佩斯 Kimpton BEM 酒店室内，为近年最新酒店作品。</dd></div>
+  <div><dt>2026</dt><dd>Moooi 25 周年米兰展；11 月首发建筑照明；12 月广州瓷砖联名。</dd></div>
+</dl>
+
+<div class="links">
+  <p class="h">延伸</p>
+  <p><a href="https://www.marcelwanders.com" target="_blank" rel="noopener">Marcel Wanders 官网（作品全集与工作室动态）</a></p>
+  <p><a href="https://www.moooi.com/us/press/Moooi-launches-three-new-designs" target="_blank" rel="noopener">Moooi 官方新闻页：三款新照明与 Powerline 轨道</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7716205637532931683" target="_blank" rel="noopener">抖音 · 「石光回响」广州讲座现场实录，2026.12，点赞 92</a></p>
+  <p><a href="https://www.iesdouyin.com/share/video/7366105734699830566" target="_blank" rel="noopener">抖音 · 走进万德斯的设计奇境：绳结椅、云沙发、Moooi，点赞 109</a></p>
+  <p><a href="https://www.bilibili.com/video/BV1k44y1q76g" target="_blank" rel="noopener">B 站 · 云导览：马塞尔·万德斯的设计锦囊（西岸美术馆「设计与奇思」展），播放 82</a></p>
+</div>
+
+<div class="colophon">
+  <p>《设界 SHEJIE DAILY》第 023 期 · 2027.01.01 · 封面故事 · 人物</p>
+  <p>资料来源：marcelwanders.com · moooi.com · dezeen.com · stirworld.com · moma.org · cooperhewitt.org · ceramicschina.com · douyin.com · bilibili.com</p>
+</div>
+
+</article>
+</body>
+</html>
